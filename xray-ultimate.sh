@@ -1,4 +1,3 @@
-cat > /tmp/xray_ultimate.sh <<'FINALSCRIPT' && chmod +x /tmp/xray_ultimate.sh && sudo /tmp/xray_ultimate.sh
 #!/bin/bash
 set -e
 RED='\033[0;31m'; GREEN='\033[0;32m'; YELLOW='\033[1;33m'; NC='\033[0m'
@@ -87,4 +86,3 @@ echo "SNI:        $SNI"
 echo "Fingerprint: chrome"
 echo "Port:       443"
 echo -e "${GREEN}===============================================${NC}"
-FINALSCRIPT
